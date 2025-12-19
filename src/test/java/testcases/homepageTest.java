@@ -36,5 +36,14 @@ public class homepageTest extends baseclass {
 	    String actualTitle = driver.getTitle();
 	    Assert.assertEquals(actualTitle, expectedTitle, "Gmail page title does not match!");
 	}
+	
+	@Test
+	public void verifyGmailButtonClick3() {
+		 homePage = new Homepage(driver);
+		homePage.clickGmailButton();
+		String expectedTitle = "Gmail: Private and secure email at no cost | Google Workspace";
+	    String actualTitle = driver.getTitle();
+	    Assert.assertEquals(actualTitle, expectedTitle, "Gmail page title does not match!");
+	}
 
 }
